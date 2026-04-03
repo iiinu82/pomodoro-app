@@ -1,0 +1,33 @@
+@import url("https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@300;400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+:root {
+  --accent-color: #f87070;
+  --background-body: #1e213f;
+  /* --text: #d7e0ff; */
+  --text: #050506;
+  --text-dark: #1e213f;
+  --background-preferences: #fff;
+  --input-background: #eff1fa;
+  /* --background-timer: #161932; */
+  --background-timer: #869184;
+  --settings-heading: #161932;
+  --default-accent: #f87070;
+  --blue-accent: #70f3f8;
+  --purple-accent: #d881f8;
+  --ekisyo-background: #859083;
+  --font-current: "Kumbh Sans", sans-serif;
+  --font-default: "Kumbh Sans", sans-serif;
+  --font-roboto-slab: "Roboto Slab", serif;
+  --font-space-mono: "Space Mono", monospace;
+}
+html,
+body {
+  height: 100%;
+}
